@@ -1,0 +1,46 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "itztas",
+  "description": "ItzTas's Claude Code plugins, each kept in its own repository.",
+  "owner": {
+    "name": "ItzTas"
+  },
+  "plugins": [
+    {
+      "name": "sei",
+      "description": "Redigir e revisar documentos no SEI (despacho, ofício, nota técnica, parecer, termos) no padrão da própria unidade, pelo MCP do SEI.",
+      "source": {
+        "source": "github",
+        "repo": "ItzTas/sei-skills"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "transferegov",
+      "description": "Operar a Esteira de Parcerias do Transferegov.br (emendas parlamentares estaduais) com Playwright e SEI.",
+      "source": {
+        "source": "github",
+        "repo": "ItzTas/transferegov-skills"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "autonomy",
+      "description": "Sets how much Claude does without asking you first (off, lite, full, ultra), per session or for every session, with /autonomy.",
+      "source": {
+        "source": "github",
+        "repo": "ItzTas/autonomy-skills"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "testability",
+      "description": "Makes Claude plan and build the means to verify its own work (flags for prompts, isolated test builds, fake clocks, test accounts, dry runs) instead of leaving the checks to you.",
+      "source": {
+        "source": "github",
+        "repo": "ItzTas/testability-skills"
+      },
+      "category": "productivity"
+    }
+  ]
+}
